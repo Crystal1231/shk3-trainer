@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+trainer_error.log
+shk3_map_ui.json
+maps/
