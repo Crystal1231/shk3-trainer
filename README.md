@@ -31,11 +31,10 @@
 
 | 文件 | 作用 |
 | --- | --- |
-| `shk3_map.py` | 主程序：导航图 + 修改器（推荐只用这个） |
+| `shk3_map.py` | 主程序：导航图 + 修改器 |
 | `shk3_map_learned.json` | 地点坐标校准缓存（28 处全部为实测 pin，永久锁定） |
 | `shk3_map_ui.json` | 运行后生成，记录「总置顶」开关状态 |
 | `maps_disp/*.bmp` | 导航图底图（每格 2 像素，由 `_render_map.py` 生成） |
-| `shk3_trainer.py` | 早期独立版修改器，功能已并入 `shk3_map.py`，留作参考 |
 | `_render_map.py` / `_yin.py` / `_iso.py` | 从光盘镜像 `SHK3_1.iso` 的 `SHK3.YIN` 重建地图底图的工具链 |
 | `trainer_error.log` | 运行后生成，出错时才写入 |
 
